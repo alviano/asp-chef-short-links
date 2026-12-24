@@ -34,7 +34,7 @@ The **Output panel** now shows the following content:
 ```asp
 __base64__("Y29ubmVjdGVkKFgsWSkgOi0gY29ubmVjdGVkKFgsWSkuCmNvbm5lY3RlZChZLFgpIDotIGNvbm5lY3RlZChYLFkpLg==").
 ```
-Use the **Decode** button in the **Output panel** to makes the following visible:
+Use the **Decode** button in the **Output panel** to make the following visible:
 ```asp
 connected(X,Y) :- connected(X,Y).
 connected(Y,X) :- connected(X,Y).
@@ -42,9 +42,9 @@ connected(Y,X) :- connected(X,Y).
 So, essentially, the **Symmetric Closure** operation instantiates a template with the predicate renaming specified in the ingredient.
 The rules are Base64-encoded and can be processed by other operations such as **Search Models** and **Optimize**.
 
-**Optional:** Use the **Set as input** button in the **Output panel** to copy the current output to the **Input panel**. You will see the `__base_64__/1` encoding once again. Remove the **Symmetric Closure** ingredient from the recipe. This should clarify that it is possible to _attach_ rules to programs using `__base_64__/1` encoding.
+**Optional:** Use the **Set as input** button in the **Output panel** to copy the current output to the **Input panel**. You will see the `__base64__/1` encoding once again. Remove the **Symmetric Closure** ingredient from the recipe. This should clarify that it is possible to _attach_ rules to programs using `__base64__/1` encoding.
 
- Copy the first example instance (reported above) in the **Input** panel. Now, add a **Search Models** operation.
+Copy the first example instance (reported above) in the **Input** panel. Now, add a **Search Models** operation.
 The symmetric closure of `connected/2` is now part of the output:
 ```asp
 connected(1,4).

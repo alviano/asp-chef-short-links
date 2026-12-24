@@ -24,13 +24,13 @@ __graph__(node((I,J)),
 
 __graph__(node((row_clue, Row)),
   label(Clue),
-  fx(40 + Row*40), fy(40),
+  fx(40), fy(40 + Row*40),
   color(transparent)
 ) :- row_clue(Row, Clue).
 
 __graph__(node((col_clue, Col)),
   label(Clue),
-  fx(40), fy(40 + Col*40),
+  fx(40 + Col*40), fy(40),
   color(transparent)
 ) :- col_clue(Col, Clue).
 

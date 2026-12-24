@@ -3,7 +3,6 @@
 The output is expected to be a CSV as follows:
 
 > `S` lines of `S` chars each, where `.` denotes a free cell, and `*` denotes a cell with water.
-Let's replace the mocked output with a real function computing the output.
 
 Add a **Search Models** with the following content:
 ```asp

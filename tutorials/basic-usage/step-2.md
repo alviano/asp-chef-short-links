@@ -1,7 +1,7 @@
 # Hello, ASP Chef!
 
 Let's start with something simple.
-Being thought for ASP, almost everything rounds around it.
+Being designed for ASP, almost everything revolves around it.
 The format of input and output is an **array of models**, where a model is an array of atoms.
 (Sometimes the notion of model is relaxed to be an array of terms, but this is not important at the moment.)
 

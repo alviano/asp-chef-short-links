@@ -14,7 +14,7 @@ say("ASP Chef").
 We will see more in the next lectures, as for example the powerful **Markdown** operation.
 To get an idea, add a **Search Models** operation with the following content:
 `````
-__base64__("IyBJIHdhbm5hIHNpbXBseSBzYXkgInt7IAogICNzaG93IFggOiBzYXkoWCkuCiAgI3Nob3cgc2VwYXJhdG9yKCIsICIpCn19ISIKCkJ1dCBJIGNvdWxkIGFsc28gb2J0YWluIGEgdGFibGUgd2l0aCBjdXN0b20gb3JkZXJpbmc6Cnt7CiAgI3Nob3cgdGgoInNheS8xIikuCiAgI3Nob3cgdHIoWCkgOiBzYXkoWCkuCiAgI3Nob3cgc29ydCgxKS4KfX0=").
+__base64__("IyBJIHdhbm5hIHNpbXBseSBzYXkgInt7IAogICNzaG93IFggOiBzYXkoWCkuCiAgI3Nob3cgc2VwYXJhdG9yKCIsICIpLgp9fSEiCgpCdXQgSSBjb3VsZCBhbHNvIG9idGFpbiBhIHRhYmxlIHdpdGggY3VzdG9tIG9yZGVyaW5nOgp7ewogICNzaG93IHRoKCJzYXkvMSIpLgogICNzaG93IHRyKFgpIDogc2F5KFgpLgogICNzaG93IHNvcnQoMSkuCn19").
 `````
 After that, add the **Markdown** operation to obtain an HTML snippet with data coming from the models in input.
 

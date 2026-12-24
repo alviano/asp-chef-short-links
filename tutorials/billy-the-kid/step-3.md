@@ -15,10 +15,10 @@ in_path(T) :- path(_,T).
 ```
 Enumerate all models by asking for 0 models and disabling the **RAISE ERROR** option.
 Note that there are 22 models or paths, but some of them comprise the same set of towns.
-Verify it by adding a **Select Predicates** ingredient learving only `in_path` and `path` in the output.
+Verify it by adding a **Select Predicates** ingredient leaving only `in_path` and `path` in the output.
 
 ASP Chef provides a **Unique** operation to remove **duplicate** models, where two models are considered equals if they have the same elements in the same order.
-So, let's add a **Sort Canonically** ingredient followed by a **Unique** operation, and exclude `path` from the uniqueness check (if you want, exclude it also from the sorting criteria).
+So, let's add a **Sort Canonical** ingredient followed by a **Unique** operation, and exclude `path` from the uniqueness check (if you want, exclude it also from the sorting criteria).
 Only 9 models are now produced in output.
 
 We can now add a **Merge** ingredient to pack all models in a single model.
@@ -34,7 +34,7 @@ Let's add a **Select Predicates** ingredient to discard the `__model__` predicat
 Finally, let's add a **Restore** ingredient for the key of the **Store** ingredient we added previously.
 Let's also click on the **ECHO** button to forward the facts representing the paths we just computed.
 
-The output should now be the following:
+The output should now be the following (the paths may be numbered differently, and may visit the same towns in a different order):
 ```asp
 in_path(1,1).
 in_path(1,2).
