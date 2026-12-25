@@ -1,0 +1,14 @@
+# More Time
+
+A computation is stopped after 5 seconds, so that a wrong program does not block your browser.
+But this program is not wrong. It only needs time.
+
+Add a **Set Timeout** ingredient, set it to `60` seconds, and move it up, before **Optimize**.
+
+Be patient... Here is the answer:
+```asp
+__costs__((-7,)).
+```
+
+Seven white queens and seven black queens. (The cost is negative because every queen is a gain.)
+How long did it take? Don't guess, let's measure it.
