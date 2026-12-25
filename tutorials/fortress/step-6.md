@@ -28,3 +28,7 @@ attack(X+DX,Y+DY) :- attack(X,Y), delta(DX,DY), grid(X+DX,Y+DY), not wall(X+DX,Y
 ```
 Note that you can add an **Operations panel** before an ingredient by clicking the button with the square and the up arrow.
 This way, you can add an operation in the middle of the recipe.
+
+## The Finished Recipe
+
+Compare your recipe with the finished one, [as a page](https://asp-chef.alviano.net/s/tutorials/fortress/page) or [in the editor](https://asp-chef.alviano.net/s/tutorials/fortress/solution).

@@ -24,3 +24,7 @@ The output is now in the required format, that is,
 ```asp
 selected(2).
 ```
+
+## The Finished Recipe
+
+Compare your recipe with the finished one, [as a page](https://asp-chef.alviano.net/s/tutorials/billy-the-kid/page) or [in the editor](https://asp-chef.alviano.net/s/tutorials/billy-the-kid/solution).

@@ -9,3 +9,7 @@ If you want to also remove the tutorial content, **before hiding ingredient head
 In the _now visible_ header bars of the **Markdown** and **Slider** ingredients, disable the **Show ingredient details** option.
 
 Alternatively, activate the visualization of all ingredients up to the **Restore** operation, and remove them from the recipe (they actually encode the tutorial content).
+
+## The Finished Recipe
+
+Compare your recipe with the finished one, [as a page](https://asp-chef.alviano.net/s/tutorials/aquarium/page) or [in the editor](https://asp-chef.alviano.net/s/tutorials/aquarium/solution).
