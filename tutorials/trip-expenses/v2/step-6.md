@@ -1,0 +1,12 @@
+# Draw the Transfers
+
+Money goes from a friend to another, so let's draw a network.
+
+Add an **Encode** ingredient, set the **Predicate** in its **Options** to `__vis__`, and use this content:
+```javascript
+{{= base64("e3srIHNlcGFyYXRvcigiLCAiKSB9fQp7CiAgZGF0YTogewogICAgbm9kZXM6IFsKICAgICAge3s9IHt7ZiJ7IGlkOiAnJHtYfScsIGxhYmVsOiAnJHtYfScsIGNvbG9yOiAnI2ZmYzljOScgfSJ9fSA6IGJhbGFuY2UoWCxCKSwgQiA8IDAgfX0sCiAgICAgIHt7PSB7e2YieyBpZDogJyR7WH0nLCBsYWJlbDogJyR7WH0nLCBjb2xvcjogJyNiMmYyYmInIH0ifX0gOiBiYWxhbmNlKFgsQiksIEIgPiAwIH19LAogICAgICB7ez0ge3tmInsgaWQ6ICcke1h9JywgbGFiZWw6ICcke1h9JywgY29sb3I6ICcjZTllY2VmJyB9In19IDogYmFsYW5jZShYLDApIH19CiAgICBdLAogICAgZWRnZXM6IFsKICAgICAge3s9IHt7ZiJ7IGZyb206ICcke1h9JywgdG86ICcke1l9JywgbGFiZWw6ICcke0F9IOKCrCcsIGFycm93czogJ3RvJyB9In19IDogcGF5KFgsWSxBKSB9fQogICAgXQogIH0sCiAgb3B0aW9uczogewogICAgbm9kZXM6IHsgc2hhcGU6ICdib3gnLCBtYXJnaW46IDEyLCBmb250OiB7IHNpemU6IDIwIH0gfSwKICAgIGVkZ2VzOiB7IHdpZHRoOiAyLCBsZW5ndGg6IDE5MCwgZm9udDogeyBzaXplOiAxOCB9IH0sCiAgICBsYXlvdXQ6IHsgcmFuZG9tU2VlZDogNyB9LAogICAgcGh5c2ljczogeyBiYXJuZXNIdXQ6IHsgYXZvaWRPdmVybGFwOiAwLjYgfSB9CiAgfQp9") }}
+```
+
+Then add a **@vis.js/Network** ingredient. If it is too tall or too short, drag the short line at its bottom.
+
+Now it is clear why 4 transfers are enough: there are two groups of friends that can settle on their own.
