@@ -10,9 +10,9 @@ return input.map(model => {
 });
 ```
 
-Now run the recipe again: click the **skip** button of **Nop** twice, for example. The cookies are always on the same person! Is `Math.random` broken?
+Now add another **Nop** ingredient, at the end, and run the recipe again: click the **skip** button of this last **Nop** a few times. The cookies are always on the same person! Is `Math.random` broken?
 
-No. The input of the ingredient is the same as before, so its output is taken from a *cache*. Usually this is what you want, because nothing is computed twice.
+No. We changed something *below* **Javascript**, and nothing above it, so its output is taken from a *cache*. Usually this is what you want, because nothing is computed twice.
 
 Add an **Invalidate Cache** ingredient, and move it up, just before **Javascript**.
-Click the **skip** button of **Nop** a few more times: now the choice changes. Remember this ingredient when the result depends on something outside the recipe: a random number, the time, a file on the web.
+Click the **skip** button of the last **Nop** a few more times: now the choice changes. Then remove this last **Nop**, we don't need it anymore. Remember this ingredient when the result depends on something outside the recipe: a random number, the time, a file on the web.
