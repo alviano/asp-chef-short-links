@@ -9,7 +9,7 @@ Then add a **@preview/SWI Prolog** ingredient. The first time it takes a moment,
 
 There is one atom for each answer, with the values of the variables in alphabetical order: `Me`, `Relation`, and `Who`.
 ```asp
-__answer__("Gaia","grandparent","Carlo").
+__answer__("Gaia",grandparent,"Carlo").
 __answer__("Gaia","cousin of degree 1, 1 times removed","Luca").
 ```
 
