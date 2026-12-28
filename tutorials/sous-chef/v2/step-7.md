@@ -2,8 +2,8 @@
 
 Well done, chef! Compare your recipe with the finished one:
 
-- [open it as a page](https://asp-chef.alviano.net/s/tutorials/sous-chef/page): only what a reader needs;
-- [open it in the editor](https://asp-chef.alviano.net/s/tutorials/sous-chef/solution): all the ingredients, to read and to change.
+- [open it as a page](https://asp-chef.alviano.net/v2/s/tutorials/sous-chef/page): only what a reader needs;
+- [open it in the editor](https://asp-chef.alviano.net/v2/s/tutorials/sous-chef/solution): all the ingredients, to read and to change.
 
 The recipe works without the assistant, as it is made of usual ingredients. Before you share it, choose **Remove** in the menu **···** of the assistant and of **@LLMs/Register API Key**: your readers need neither.
 
