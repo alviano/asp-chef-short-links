@@ -3,8 +3,8 @@
 Slots are fine for the solver, but people have a clock.
 Let's take the fastest plan (with the fewest cooks), and count back from dinner.
 
-We need to write times as `16:00`. Add a **Lua String @-terms** ingredient, which gives functions on strings to the next program.
-Then add a **Search Models** ingredient with the following content:
+We need to write times as `16:00`. The function `@string_format` does it: programs can call functions on strings without adding anything to the recipe.
+Add a **Search Models** ingredient with the following content:
 ```asp
 best(I) :- plan(I,length(L)), plan(I,cooks(N)), #count{J : plan(J,length(L')), plan(J,cooks(N')), (L',N') < (L,N)} = 0.
 start(T,S) :- best(I), plan(I,start(T,S)).
