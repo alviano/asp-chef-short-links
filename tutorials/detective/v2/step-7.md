@@ -2,8 +2,8 @@
 
 Case closed! Compare your recipe with the finished one:
 
-- [open it as a page](https://asp-chef.alviano.net/s/tutorials/detective/page): only what a reader needs;
-- [open it in the editor](https://asp-chef.alviano.net/s/tutorials/detective/solution): all the ingredients, to read and to change.
+- [open it as a page](https://asp-chef.alviano.net/v2/s/tutorials/detective/page): only what a reader needs;
+- [open it in the editor](https://asp-chef.alviano.net/v2/s/tutorials/detective/solution): all the ingredients, to read and to change.
 
 You can turn your own recipe into a page. In the menu **···** of the ingredients that only do the work, turn off **Details**. Then click **Share** at the top right, choose **A page**, and look at the result with **Preview**.
 
