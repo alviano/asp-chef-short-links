@@ -2,8 +2,8 @@
 
 The bakery is ready to open! Compare your recipe with the finished one:
 
-- [open it as a page](https://asp-chef.alviano.net/s/tutorials/bakery/page): only what a reader needs;
-- [open it in the editor](https://asp-chef.alviano.net/s/tutorials/bakery/solution): all the ingredients, to read and to change.
+- [open it as a page](https://asp-chef.alviano.net/v2/s/tutorials/bakery/page): only what a reader needs;
+- [open it in the editor](https://asp-chef.alviano.net/v2/s/tutorials/bakery/solution): all the ingredients, to read and to change.
 
 ## Go on by yourself
 

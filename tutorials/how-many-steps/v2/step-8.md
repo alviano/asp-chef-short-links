@@ -2,8 +2,8 @@
 
 The picture is on the wall! Compare your recipe with the finished one:
 
-- [open it as a page](https://asp-chef.alviano.net/s/tutorials/how-many-steps/page): only what a reader needs;
-- [open it in the editor](https://asp-chef.alviano.net/s/tutorials/how-many-steps/solution): all the ingredients, to read and to change.
+- [open it as a page](https://asp-chef.alviano.net/v2/s/tutorials/how-many-steps/page): only what a reader needs;
+- [open it in the editor](https://asp-chef.alviano.net/v2/s/tutorials/how-many-steps/solution): all the ingredients, to read and to change.
 
 ## Go on by yourself
 
